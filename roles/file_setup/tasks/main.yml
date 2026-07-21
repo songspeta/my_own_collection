@@ -1,7 +1,7 @@
-   ---
-   # Задача: создать файл с помощью нашего кастомного модуля
-   - name: Create file using my_own_module
-     my_own_namespace.yandex_cloud_elk.my_own_module:
-       path: "{{ file_setup_path }}"
-       content: "{{ file_setup_content }}"
-       force_change: "{{ file_setup_force_change }}"
+---
+# Задача: создать файл с помощью нашего кастомного модуля
+- name: Create file using my_own_module
+  my_own_namespace.yandex_cloud_elk.my_own_module:
+    path: "{{ file_setup_path }}"
+    content: "{{ file_setup_content }}"
+    force_change: "{{ file_setup_force_change }}"
