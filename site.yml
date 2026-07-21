@@ -1,0 +1,8 @@
+   ---
+   - name: Use file_setup role from collection
+     hosts: localhost
+     connection: local
+     gather_facts: false
+
+     roles:
+       - file_setup

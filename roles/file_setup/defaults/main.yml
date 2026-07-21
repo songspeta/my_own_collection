@@ -1,0 +1,5 @@
+---
+# Дефолтные параметры для модуля my_own_module
+file_setup_path: /tmp/default_file.txt
+file_setup_content: "Default content created by file_setup role"
+file_setup_force_change: false
